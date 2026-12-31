@@ -1,0 +1,24 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif}
+.shell{min-height:100vh;background:#eef0f6;color:#14162b;padding:32px 20px}
+.shell.dark{background:#0d0f1a;color:#f2f3f8}
+main{max-width:1120px;margin:0 auto;display:grid;gap:20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px}
+h1{font-size:32px;margin:0;letter-spacing:-.02em}header p{margin:4px 0 0;opacity:.65}h2{font-size:16px;margin:0 0 16px}
+.toggle{display:flex;gap:8px;align-items:center;padding:10px 14px;border-radius:12px;border:1px solid rgba(120,125,160,.35);background:rgba(255,255,255,.55);color:inherit;cursor:pointer;backdrop-filter:blur(12px)}
+.dark .toggle{background:rgba(255,255,255,.08)}
+.cards,.charts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards article,.panel{background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.7);border-radius:16px;padding:20px;backdrop-filter:blur(14px);box-shadow:0 8px 28px rgba(20,22,60,.07)}
+.dark .cards article,.dark .panel{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);box-shadow:none}
+.cards span{display:flex;gap:8px;align-items:center;opacity:.7;font-size:14px}
+.cards strong{display:block;font-size:36px;letter-spacing:-.03em;margin:12px 0 4px}.cards small{opacity:.6}
+.pieWrap{display:flex;align-items:center;gap:20px}.legend{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.legend li{display:flex;align-items:center;gap:8px}.legend strong{margin-left:auto}.dot{width:10px;height:10px;border-radius:50%}
+.purple{background:#6b2bff}.amber{background:#f59e0b}.red{background:#dc2626}
+.bars{display:flex;align-items:flex-end;gap:20px;height:180px}.barCol{flex:1;display:grid;justify-items:center;gap:8px;align-content:end;height:100%}
+.bar{width:44px;border-radius:8px 8px 0 0;background:#6b2bff}.barCol span{font-size:13px;font-weight:600}.barCol small,.axis small{opacity:.6}
+.line{width:100%;height:150px}.axis{display:flex;justify-content:space-between}
+.tools{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:16px}.tools label{display:grid;gap:6px;font-size:14px}
+input,select{padding:10px 12px;border:1px solid rgba(120,125,160,.4);border-radius:10px;background:transparent;color:inherit}
+table{width:100%;border-collapse:collapse}th,td{padding:12px;text-align:left;border-bottom:1px solid rgba(120,125,160,.22)}
+th{font-size:13px;opacity:.65}.paid{color:#087f3f}.pending{color:#b45309}.failed{color:#dc2626}
+@media(max-width:860px){.cards,.charts{grid-template-columns:1fr}.tablePanel{overflow-x:auto}}
